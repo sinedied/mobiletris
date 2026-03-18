@@ -1,0 +1,11 @@
+{
+  "name": "mobiletris",
+  "version": "1.0.0",
+  "description": "Mobile-optimized Tetris web game with touch controls and neon arcade aesthetic",
+  "scripts": {
+    "start": "npx serve -l 3000 -s .",
+    "dev": "npx serve -l 3000 -s ."
+  },
+  "keywords": ["tetris", "game", "mobile", "web"],
+  "license": "MIT"
+}
