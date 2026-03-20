@@ -28,8 +28,8 @@
     #app {
       display: flex;
       flex-direction: column;
-      height: 100dvh;
       height: 100vh;
+      height: 100dvh;
       max-width: 480px;
       margin: 0 auto;
       padding: env(safe-area-inset-top, 4px) 6px env(safe-area-inset-bottom, 4px) 6px;
@@ -312,7 +312,7 @@
 
     // ========== STATE ==========
     let BLOCK = 30;
-    let grid = [];
+    let grid = Array.from({ length: ROWS }, () => Array(COLS).fill(0));
     let piece = null;
     let nextType = 0;
     let bag = [];
@@ -534,7 +534,7 @@
 
     // ========== GAME FLOW ==========
     function startGame() {
-      initAudio();
+      try { initAudio(); } catch (_) {}
       grid = Array.from({ length: ROWS }, () => Array(COLS).fill(0));
       bag = []; fillBag();
       score = 0; level = 1; totalLines = 0; combo = -1;
